@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200">
+  <rect width="400" height="200" fill="red"/>
+  <text x="200" y="105" fill="white" font-size="24" text-anchor="middle">
+    Main Project Image
+  </text>
+</svg>
